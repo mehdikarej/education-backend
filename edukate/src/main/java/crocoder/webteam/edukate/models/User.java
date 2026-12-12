@@ -54,11 +54,10 @@ public User() {
 
 	// TODO Auto-generated constructor stub
 }
-public User(Long id, String firstName, String lastName, String email, String phoneNumber, String password,
+public User(String firstName, String lastName, String email, String phoneNumber, String password,
 		String address, String specialty, String experience, String phoneNumberChild, String status, String cv,
 		String photo, List<Role> roles, List<Course> courses, List<Evaluation> studentEvaluations,
 		List<Evaluation> teacherEvaluations) {
-	this.id=id;
 	this.firstName = firstName;
 	this.lastName = lastName;
 	this.email = email;

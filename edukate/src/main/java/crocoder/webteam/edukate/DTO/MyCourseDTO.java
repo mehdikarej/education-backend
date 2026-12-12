@@ -15,7 +15,7 @@ public class MyCourseDTO {
 	}
 	
 	public MyCourseDTO(Long id, String name, String description, String timming) {
-		super();
+		
 		this.id = id;
 		this.name = name;
 		this.description = description;

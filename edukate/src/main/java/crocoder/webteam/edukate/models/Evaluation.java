@@ -36,8 +36,8 @@ public class Evaluation {
 	public Evaluation() {
 	
 	}
-	public Evaluation(Long id, Integer note, String remark, Classe classe, Course course, User student, User teacher) {
-		this.id = id;
+	public Evaluation(Integer note, String remark, Classe classe, Course course, User student, User teacher) {
+	
 		this.note = note;
 		this.remark = remark;
 		this.classe = classe;
@@ -47,9 +47,6 @@ public class Evaluation {
 	}
 	public Long getId() {
 		return id;
-	}
-	public void setId(Long id) {
-		this.id = id;
 	}
 	public Integer getNote() {
 		return note;

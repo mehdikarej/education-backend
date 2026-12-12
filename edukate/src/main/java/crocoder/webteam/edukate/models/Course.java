@@ -35,9 +35,8 @@ public Course() {
 
 	// TODO Auto-generated constructor stub
 }
-public Course(Long id, String name, String description, String timming, User user, List<Evaluation> evaluations) {
+public Course(String name, String description, String timming, User user, List<Evaluation> evaluations) {
 	
-	this.id = id;
 	this.name = name;
 	this.description = description;
 	this.timming = timming;
@@ -46,9 +45,6 @@ public Course(Long id, String name, String description, String timming, User use
 }
 public Long getId() {
 	return id;
-}
-public void setId(Long id) {
-	this.id = id;
 }
 public String getName() {
 	return name;
